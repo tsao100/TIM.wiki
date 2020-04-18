@@ -10,6 +10,7 @@
 1. P2P
     * [6.1 Peer-to-Peer (P2P) System](https://sls.weco.net/node/12916)
     * [Peer to peer networking in C# using WebRTC](https://github.com/Phylliida/P2P.NET)
+    * [Code a simple P2P blockchain in Go!](https://medium.com/@mycoralhealth/code-a-simple-p2p-blockchain-in-go-46662601f417)
 1. Blockchain
 
 ## Wish list:
