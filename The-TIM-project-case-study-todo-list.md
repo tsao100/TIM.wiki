@@ -1,0 +1,20 @@
+# 2020 April 18:
+1. TrackCenterLine + Rail + ThirdRail + Fastener + TrackForm = Track
+    * This Object Hierarchy needs to be tested, due to I am not so familiar with the real world and the abstract world.
+1. Tracks + Civil + E&M = Railway
+    * This would be the extreme target of this project.
+
+## Research:
+1. P2P
+    * [6.1 Peer-to-Peer (P2P) System](https://sls.weco.net/node/12916)
+    * [Peer to peer networking in C# using WebRTC](https://github.com/Phylliida/P2P.NET)
+1. Blockchain
+
+## Wish list:
+1. GetTurnoutDCList()
+1. Data driven system with DMU in Revit
+1. Track Quantity Survey (TQS) to be listed in Revit or exported to Excel.
+1. DMU in Revit
+
+
+
