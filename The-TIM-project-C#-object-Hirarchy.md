@@ -1,18 +1,16 @@
-2020 April 18:
+# 2020 April 18:
 TrackCenterLine + Rail + ThirdRail + Fastener + TrackForm = Track
 Tracks + Civil + E&M = Railway
 
-P2P
+## research:
+1. P2P
+1. Blockchain
 
-Blockchain
+### Wish list:
+1. GetTurnoutDCList()
+1. Data driven system with DMU in Revit
+1. Track Quantity Survey (TQS) to be listed in Revit or exported to Excel.
+1. DMU in Revit
 
-GetTurnoutDCList()
 
-Data driven system with DMU in Revit
-
-Track Quantity Survey (TQS) to be listed in Revit or exported to Excel.
-
-DMU in Revit
-
-Converter that across BIM apps.
 
