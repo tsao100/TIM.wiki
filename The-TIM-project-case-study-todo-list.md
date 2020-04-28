@@ -27,6 +27,6 @@
 1. Data driven system with DMU in Revit
 1. Track Quantity Survey (TQS) to be listed in Revit or exported to Excel.
 1. DMU in Revit
-1. The element, ModelCurve, created in the revit document, can setEntity to store extra data. The work flow: create a data structure, attach it to a ModelCurve, populate it with data, and retrieve the data back from the ModelCurve. 也就是說線形資料可以"附著在(attach to)" ModelCurve.
+1. The element, ModelCurve, created in the revit document, can setEntity to store extra data. The work flow: create a data structure, attach it to a ModelCurve, populate it with data, and retrieve the data back from the ModelCurve. 也就是說線形資料可以透這個方法"附著在(attach to)" ModelCurve.
 
 
