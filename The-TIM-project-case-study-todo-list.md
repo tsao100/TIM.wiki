@@ -20,6 +20,7 @@
     * [Multi-Targeting Revit Versions, CAD Terms, Textures](https://thebuildingcoder.typepad.com/blog/2018/06/multi-targeting-revit-versions-cad-terms-texture-maps.html)
     * [How to maintain revit plug-ins for multiple versions](https://archi-lab.net/how-to-maintain-revit-plug-ins-for-multiple-versions/)
 1. The data XML to resident in the Revit storage.
+    * Work @ "static class CreatedAlignmentDataSchema{}"
     * ALD檔案的擴充性不佳，多年來的經驗得知xml格式是首選，未來配合LandXml的格式擴充，除了解決擴充性外，也可與商業軟體進行資料交換。
     * Create the Alignment data editor or viewer based on the Excel environment.
 1. GetTurnoutDCList()
