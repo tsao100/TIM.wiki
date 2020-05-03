@@ -1,5 +1,6 @@
 ## LandXML and Revit document manipulation
 1. The function to attach the LandXML to a Revit Document is started to implement on April 28, 2020.`public void ReadLandXML()` And finished by May 1, 2020.
+    * ### Create the Alignment data editor or viewer based on the Excel environment. Start on May 4, 2020.
 1. DMU study started on May 1, 2020. [使用DMU（Dynamic Model Update)實現聯動。](https://blog.csdn.net/lushibi/article/details/50629022)
 1. The ALD files are listed in the *.prj file for each rail project. The "Prj2LandXML" function was built in Excel "XML多". I plan to build the "Prj2LandXML" function in revit. 
 1. Create the track alignment in AutoCAD was implemented, I plan to build the "CreateTrackAlignment" function in revit.
