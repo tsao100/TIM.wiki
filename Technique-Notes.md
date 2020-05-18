@@ -7,4 +7,5 @@
 1. The ALD files are listed in the *.prj file for each rail project. The "Prj2LandXML" function was built in Excel "XML多". I plan to build the "Prj2LandXML" function in revit. 
 1. Create the track alignment in AutoCAD was implemented, I plan to build the "CreateTrackAlignment" function in revit.
 
-
+## 在SQL Server 2008 R2上觸發 trigger 時呼叫C#(CLR)程式
+1. [在SQL Server 2008 R2上觸發 trigger 時呼叫C#(CLR)程式](https://dotblogs.com.tw/help/2012/06/14/72793)
