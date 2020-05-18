@@ -10,3 +10,4 @@
 ## SQL Server trigger
 1. [在SQL Server 2008 R2上觸發 trigger 時呼叫C#(CLR)程式 - part1](https://dotblogs.com.tw/help/2012/06/14/72793)
 1. [在SQL Server 2008 R2上觸發 trigger 時呼叫C#(CLR)程式 - part2](https://dotblogs.com.tw/help/2012/06/15/72808)
+1. [Monitor and receive notifications on record table change](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency)
