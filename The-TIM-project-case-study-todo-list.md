@@ -18,6 +18,9 @@
 ## Wish list:
 1. Run in Revit 2018, 2019,.... **Work start on April, 21, 2020.**
     * [Multi-Targeting Revit Versions, CAD Terms, Textures](https://thebuildingcoder.typepad.com/blog/2018/06/multi-targeting-revit-versions-cad-terms-texture-maps.html)
+
+    * [Localized applications for the Revit Exchange Store](https://adndevblog.typepad.com/aec/2013/08/localized-applications-for-the-revit-exchange-store.html)
+
     * [How to maintain revit plug-ins for multiple versions](https://archi-lab.net/how-to-maintain-revit-plug-ins-for-multiple-versions/)
 1. Localization and multi-lanaguage
     * [Automatically localizing applications with Google Translate](https://www.codeproject.com/Articles/443592/Automatically-localizing-applications-with-Google)
