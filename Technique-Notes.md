@@ -13,4 +13,4 @@
 1. [Monitor and receive notifications on record table change](https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency)
 
 ## Autodesk.Revit.SDK
-1. 作者：Zhmayev Yaroslav[Autodesk.Revit.SDK](https://github.com/CodeCavePro/revit-sdk) for Multi-Target solution.
+1. 作者：Zhmayev Yaroslav [Autodesk.Revit.SDK](https://github.com/CodeCavePro/revit-sdk) Nuget for Multi-Target solution.
