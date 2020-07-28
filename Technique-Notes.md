@@ -14,3 +14,6 @@
 
 ## Autodesk.Revit.SDK
 1. 作者：Zhmayev Yaroslav [Autodesk.Revit.SDK](https://github.com/CodeCavePro/revit-sdk) Nuget for Multi-Target solution.
+
+## 有關Nuget
+1. Nuget 套件將專案以"套件"製作，然後再發佈到Nuget.org或公開的位置，公開給其他人使用，或發佈到電腦中的本個資料夾供自己使用。
