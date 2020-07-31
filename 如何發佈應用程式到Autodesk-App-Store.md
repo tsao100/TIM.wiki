@@ -5,4 +5,4 @@
 
 ### To do list
 1. 申請 BlueSnap 或 PayPal. 
-1. 
+1. 設計Banner, Logo、決定公司名稱。
