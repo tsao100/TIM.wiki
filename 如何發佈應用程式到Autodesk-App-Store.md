@@ -6,3 +6,4 @@
 ### To do list
 1. 申請 BlueSnap 或 PayPal. 
 1. 設計Banner, Logo、決定公司名稱。
+1. 製作應用程式的說明文件，填入Autodesk App Store。
