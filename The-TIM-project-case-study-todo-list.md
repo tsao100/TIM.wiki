@@ -27,7 +27,7 @@
     * [Localized applications for the Revit Exchange Store](https://adndevblog.typepad.com/aec/2013/08/localized-applications-for-the-revit-exchange-store.html)
 ***
 1. The data XML to resident in the Revit storage. **Work start on August, 17, 2020.**
-    * Work @ "static class CreatedAlignmentDataSchema{}"
+    * Work @ "LoadLandXMLIntoDataStorage()"<----------------August, 17, 2020.
     * ALD檔案的擴充性不佳，多年來的經驗得知xml格式是首選，未來配合LandXml的格式擴充，除了解決擴充性外，也可與商業軟體進行資料交換。
     * Create the Alignment data editor or viewer based on the Excel environment.
 1. GetTurnoutDCList()
