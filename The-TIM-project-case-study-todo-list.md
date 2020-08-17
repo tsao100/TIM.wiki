@@ -16,6 +16,7 @@
 1. Blockchain
 
 ## Wish list:
+***
 1. Run in Revit 2018, 2019,.... **Work start on April, 21, 2020. Finished**
     * [Multi-Targeting Revit Versions, CAD Terms, Textures](https://thebuildingcoder.typepad.com/blog/2018/06/multi-targeting-revit-versions-cad-terms-texture-maps.html)
 
@@ -24,7 +25,7 @@
     * [Automatically localizing applications with Google Translate](https://www.codeproject.com/Articles/443592/Automatically-localizing-applications-with-Google)
 
     * [Localized applications for the Revit Exchange Store](https://adndevblog.typepad.com/aec/2013/08/localized-applications-for-the-revit-exchange-store.html)
-
+***
 1. The data XML to resident in the Revit storage. **Work start on August, 17, 2020.**
     * Work @ "static class CreatedAlignmentDataSchema{}"
     * ALD檔案的擴充性不佳，多年來的經驗得知xml格式是首選，未來配合LandXml的格式擴充，除了解決擴充性外，也可與商業軟體進行資料交換。
