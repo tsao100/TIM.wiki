@@ -31,6 +31,8 @@
 ***
     * Create the Track Alignment data editor based on the Windows Form environment.<----------------August, 21, 2020.
         > Use DataGridView windows form control.
+
+1. There is a bug to be debug: CX, CY while the circular curve length greater or equal than half circle.
 1. GetTurnoutDCList()
 1. Data driven system with DMU in Revit
 1. Track Quantity Survey (TQS) to be listed in Revit or exported to Excel.
